@@ -1,3 +1,6 @@
 Welcome to the GLPlot.jl wiki!
 
-Image 
+
+
+![sobel filtered image](https://raw.githubusercontent.com/SimonDanisch/GLPlot.jl/master/docs/sobel.png)
+[Image Viewing](https://github.com/SimonDanisch/GLPlot.jl/wiki/Image-Viewing)
