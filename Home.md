@@ -23,3 +23,6 @@ Welcome to the GLPlot.jl wiki!
 [Stereoscopic 3D](https://github.com/SimonDanisch/GLPlot.jl/wiki/Stereoscopic-3D)  
 
 ![Anaglyph Renderings](https://raw.githubusercontent.com/SimonDanisch/GLPlot.jl/master/docs/anaglyph.png)
+***
+[Interaction + OpenCL](https://github.com/SimonDanisch/GLPlot.jl/wiki/Interaction)
+![Anaglyph Renderings](https://raw.githubusercontent.com/SimonDanisch/GLPlot.jl/master/docs/interaction.png)
