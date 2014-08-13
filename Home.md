@@ -17,7 +17,9 @@ Welcome to the GLPlot.jl wiki!
 ![maximum intensity projection + iso image](https://raw.githubusercontent.com/SimonDanisch/GLPlot.jl/master/docs/volume.png)
 ***
 [Surfaces](https://github.com/SimonDanisch/GLPlot.jl/wiki/Surfaces)
+
 ![Surface](https://raw.githubusercontent.com/SimonDanisch/GLPlot.jl/master/docs/surface.png)
 ***
 [Stereoscopic 3D](https://github.com/SimonDanisch/GLPlot.jl/wiki/Stereoscopic-3D)  
+
 ![Anaglyph Renderings](https://raw.githubusercontent.com/SimonDanisch/GLPlot.jl/master/docs/anaglyph.png)
