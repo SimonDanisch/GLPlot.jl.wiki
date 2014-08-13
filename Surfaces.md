@@ -1,3 +1,5 @@
+More details will follow!
+Please look for now into GLPlot/examples
 ```Julia
 N = 128
 texdata = [zdata(i/N, j/N, 5) for i=1:N, j=1:N]
