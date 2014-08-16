@@ -7,6 +7,8 @@ Pkg.clone("https://github.com/SimonDanisch/GLWindow.jl.git")
 
 Pkg.clone("https://github.com/SimonDanisch/GLAbstraction.jl.git")
 
+Pkg.clone("https://github.com/SimonDanisch/GLText.jl.git")
+
 Pkg.clone("https://github.com/SimonDanisch/GLPlot.jl.git")
 
 The rest should be fetched by REQUIRE.
