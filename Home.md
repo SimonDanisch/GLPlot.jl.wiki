@@ -6,6 +6,8 @@ Welcome to the GLPlot.jl wiki!
 [Installation](https://github.com/SimonDanisch/GLPlot.jl/wiki/Installation)
 
 ***
+[Display Creation](https://github.com/SimonDanisch/GLPlot.jl/wiki/Display-Creation)
+***
 
 [Image Viewing](https://github.com/SimonDanisch/GLPlot.jl/wiki/Image-Viewing)
 
