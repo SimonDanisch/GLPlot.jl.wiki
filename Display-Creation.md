@@ -22,16 +22,7 @@ If you choose `async=false`, you need to start the (blocking) renderloop yoursel
 You can add plots to the display with `glplot()`.
 Notice, that glplot is in some cases sensitive to order (for example with transparent objects).
 
-The other way, to render the plots with full controle over camera, window and renderloop is done quite easily as well.
-You just need to do the calls in createdisplay yourself, which enables you to for example change the inputs into the camera:
-```Julia
-using GLPlot, GLWindow, GLAbstraction
-global window 	= createwindow("GLPlot", w, h) 
-global pcamera 	= PerspectiveCamera(window.inputs, eyeposition, lookat)
-global ocamera 	= OrthographicCamera(window.inputs)
-@async renderloop(window)
-```
-The cameras needs to be global and with that exact name, as its needed for the default camera for creating the plotting objects. You can work around this, by supplying a camera as a parameter to glplot:
+You can supply a camera as a parameter to glplot:
 `glplot(somethingtoplot, camera=yourcamera)`
 
 If you want to change the behaviour of the camera, you can just either pass over another dictionary of signals, than returned by window.inputs, or create the camera yourself.
