@@ -1,6 +1,8 @@
 There are several ways of creating a window.
 The simplest option is just to use:
+
 `window = createdisplay()`
+
 Options are:
 ```
 using GLPlot, GLAbstraction
