@@ -1,19 +1,9 @@
-You still need to install packages manually, as the packages are not in metadata yet. 
-Unregistered packages you need to install:
+Now you can just install GLPlot by executing Pkg.add("GLPlot") in the Julia-REPL.
+Note, that only 0.3- works well at the moment.
 
-Pkg.clone("https://github.com/JuliaGL/ModernGL.jl.git")
-
-Pkg.clone("https://github.com/SimonDanisch/GLWindow.jl.git")
-
-Pkg.clone("https://github.com/SimonDanisch/GLAbstraction.jl.git")
-
-Pkg.clone("https://github.com/SimonDanisch/GLText.jl.git")
-
-Pkg.clone("https://github.com/SimonDanisch/GLPlot.jl.git")
-
-The rest should be fetched by REQUIRE.
 You might run into problems while installing GLFW, as the binary-fetching/compiling doesn't always work correctly.
 Worst case scenario is, that you need to install GLFW by yourself.(http://www.glfw.org/)
+(On Unix you need cmake, xorg-dev and libglu1-mesa-dev, which can install with e.g. `sudo apt-get install cmake xorg-dev libglu1-mesa-dev`)
 
 Also, you need modestly modern video driver, which is not guaranteed on all platforms.
 So, just try out your luck. 
