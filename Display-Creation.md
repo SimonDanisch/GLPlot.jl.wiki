@@ -15,7 +15,7 @@ using GLPlot, GLAbstraction
 returns:
 	window with window event signals
 =#
-createdisplay(;async=false, w=500, h=500, eyeposition=Vec3(1,1,0), lookat=Vec3(0))`
+createdisplay(;async=false, w=500, h=500, eyeposition=Vec3(1,1,0), lookat=Vec3(0))
 ```
 If you choose `async=false`, you need to start the (blocking) renderloop yourself. 
 
