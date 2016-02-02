@@ -28,7 +28,7 @@ You can supply a camera as a parameter to glplot:
 `glplot(somethingtoplot, camera=yourcamera)`
 
 If you want to change the behaviour of the camera, you can just either pass over another dictionary of signals, than returned by window.inputs, or create the camera yourself.
-For reference, here are the cunstructors for the cameras:
+For reference, here are the constructors for the cameras:
 ```Julia
 #= 
 Creates a perspective camera from a dict of signals
