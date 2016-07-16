@@ -4,10 +4,12 @@ First make sure that you have all dependencies for GLFW installed.
 
 ###GLFW Dependencies
 ####Linux:
-You need cmake, xorg-dev and libglu1-mesa-dev, which can be install with e.g. `sudo apt-get install cmake xorg-dev libglu1-mesa-dev`)
+You need CMake, xorg-dev and libglu1-mesa-dev, which can be install with e.g. `sudo apt-get install cmake xorg-dev libglu1-mesa-dev`)
 ####OSX:
-You need cmake, which needs to be executable via the command line. You can get cmake from  http://www.cmake.org, or directly from this url: http://www.cmake.org/files/v3.0/cmake-3.0.0-Darwin64-universal.dmg.
-Install the dmg and enable the installation of the command-line tools. (Can also be done via the GUI after the install).
+You need CMake, which needs to be executable via the command line. You can get CMake from http://www.cmake.org, or directly from this url: http://www.cmake.org/files/v3.0/cmake-3.0.0-Darwin64-universal.dmg.
+Install the dmg and enable the installation of the command-line tools.
+(Can also be done via the GUI after the install).
+CMake is also available via [Homebrew](https://brew.sh) by executing `brew install cmake`.
 ####Windows:
 should just work!
 
